@@ -1,4 +1,4 @@
-# 🕵️‍♂️ Log Analyzer
+# Log Analyzer
 
 ![Badge Status](https://img.shields.io/badge/Status-Ativo-brightgreen)
 ![Badge Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-blue)
@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
 - **Detecção Inteligente**: Identifica automaticamente o tipo de log (Web ou SSH).
 - **Proteção contra Força Bruta**: Detecta múltiplas tentativas de login falhas (SSH).
@@ -21,7 +21,7 @@
 
 ---
 
-## 🚀 Instalação
+## Instalação
 
 Clone o repositório para sua máquina local e dê permissão de execução para o script.
 
@@ -33,7 +33,7 @@ chmod +x log-analyzer.sh
 
 ---
 
-## 💻 Como Usar
+## Como Usar
 
 Execute o script passando os argumentos necessários.
 
@@ -61,12 +61,12 @@ Execute o script passando os argumentos necessários.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Esta ferramenta foi desenvolvida com propósitos educacionais e defensivos. É projetada para ajudar administradores de sistemas e profissionais de segurança a identificar comportamentos maliciosos em seus próprios sistemas. **Não use esta ferramenta em sistemas onde você não tem permissão explícita.**
 
 ---
 
-## 📜 Licença
+## Licença
 
 Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
