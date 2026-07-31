@@ -1,0 +1,12 @@
+# Logs e Arquivos Gerados
+*.log
+!samples/*.log
+*.html
+!templates/*.html
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
